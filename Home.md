@@ -10,6 +10,8 @@ Future roadmap:
 * Demo web application using Rezoom.SQL
 * Rezoom helper utilities for loops that build lists (`planseq`? `seqplan`?)
 * SQL enhancements
+  * Alter table drop column/constraint
+  * Alter table alter column
   * [Window functions](Window-Functions)
   * [Linters](Linters)
   * Table-valued functions

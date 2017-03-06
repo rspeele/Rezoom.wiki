@@ -42,4 +42,4 @@ rzsql.json, like so:
 ```
 
 This would be one of the potential applications for
-[plugins](Plugins.md).
+[plugins](Plugins).

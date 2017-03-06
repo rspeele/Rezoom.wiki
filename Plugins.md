@@ -1,7 +1,7 @@
 # Plugins
 
 We should let users extend Rezoom.SQL with their own plugins, which
-could implement custom [linters](Linters.md) and backends.
+could implement custom [linters](Linters) and backends.
 
 The idea here is that you can point to your own .dlls in rzsql.json like so:
 

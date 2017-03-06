@@ -10,12 +10,12 @@ Future roadmap:
 * Demo web application using Rezoom.SQL
 * Rezoom helper utilities for loops that build lists (`planseq`? `seqplan`?)
 * SQL enhancements
-  * [Window functions](Window-Functions.md)
-  * [Linters](Linters.md)
+  * [Window functions](Window-Functions)
+  * [Linters](Linters)
   * Table-valued functions
   * User-defined scalar functions
   * User-defined table-valued functions
   * Custom ordering parameters
-  * [Plugins](Plugins.md)
+  * [Plugins](Plugins)
   * SQL Sandboxes
   * Dynamic query API

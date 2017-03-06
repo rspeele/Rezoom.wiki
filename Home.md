@@ -15,7 +15,7 @@ Future roadmap:
   * Table-valued functions
   * User-defined scalar functions
   * User-defined table-valued functions
-  * Custom ordering parameters
+  * [Custom ordering parameters](Custom-Ordering)
   * [Plugins](Plugins)
-  * SQL Sandboxes
+  * [SQL Sandboxes](Sandboxes)
   * Dynamic query API
